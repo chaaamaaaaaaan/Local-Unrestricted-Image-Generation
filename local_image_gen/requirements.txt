@@ -1,0 +1,22 @@
+# Dependencies for Local Unrestricted Image Generation
+# Stable Diffusion using diffusers library
+
+# PyTorch with MPS (Metal Performance Shaders) support for Mac
+torch>=2.0.0
+
+# Hugging Face diffusers library for Stable Diffusion
+diffusers>=0.25.0
+
+# Transformers for model components
+transformers>=4.36.0
+
+# Accelerate for optimized inference
+accelerate>=0.25.0
+
+# PEFT for LoRA (optional but recommended for fine-tuning)
+peft>=0.7.0
+
+# Additional dependencies
+pillow>=10.0.0
+numpy>=1.24.0
+safetensors>=0.4.0
